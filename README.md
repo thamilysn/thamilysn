@@ -1,8 +1,8 @@
 # Oiiiii! 👋 Eu me chamo Thamily, prazer!
 
-🎓 Estudante de Ciência da Computação na UVV.
+🎓 Atualmente eu sou uma estudante de Ciência da Computação, e faço minha graduação na UVV.
 
-💻 Tenho interesse principalmente em desenvolvimento Back-end, mas estou aberta a oportunidades em diversas áreas de Tecnologia da Informação.
+💻 Tenho interesse principalmente em desenvolvimento Back-end, mas estou aberta a oportunidades em diversas áreas de Tecnologia da Informação.😉
 
 ## Tecnologias
 
@@ -14,21 +14,20 @@
 - GitHub
 - Linux
 
-## Atualmente estudando
+## Atualmente estudando...
 
 - Qualidade e Testes de Software
-- Estruturas de Dados
+- Estrutura de Dados
 - Banco de Dados
 - Desenvolvimento de Sistemas Para Web 
 
 ## Objetivos
 
-- Conseguir meu primeiro estágio em TI
+- Conseguir minha primeira oportunidade de estágio em TI
 - Aprimorar minhas habilidades e soft skills
 - Desenvolver projetos práticos
 
 ## Contato
-
 LinkedIn: (https://www.linkedin.com/in/thamily-silva-nogueira-1667912a7/)
 
 Email: thamilysilvanogueira@gmail.com
