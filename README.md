@@ -1,16 +1,34 @@
-## Hi there 👋
+# Oiiiii! 👋 Eu me chamo Thamily, prazer!
 
-<!--
-**thamilysn/thamilysn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação na UVV.
 
-Here are some ideas to get you started:
+💻 Tenho interesse principalmente em desenvolvimento Back-end, mas estou aberta a oportunidades em diversas áreas de Tecnologia da Informação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- Java
+- Python
+- C#
+- SQL
+- Git
+- GitHub
+- Linux
+
+## Atualmente estudando
+
+- Qualidade e Testes de Software
+- Estruturas de Dados
+- Banco de Dados
+- Desenvolvimento de Sistemas Para Web 
+
+## Objetivos
+
+- Conseguir meu primeiro estágio em TI
+- Aprimorar minhas habilidades e soft skills
+- Desenvolver projetos práticos
+
+## Contato
+
+LinkedIn: (https://www.linkedin.com/in/thamily-silva-nogueira-1667912a7/)
+
+Email: thamilysilvanogueira@gmail.com
