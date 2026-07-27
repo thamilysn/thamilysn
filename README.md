@@ -28,6 +28,6 @@
 - Desenvolver projetos práticos
 
 ## Contato
-LinkedIn: (https://www.linkedin.com/in/thamily-silva-nogueira-1667912a7/)
+LinkedIn: https://www.linkedin.com/in/thamily-silva-nogueira-1667912a7/
 
 Email: thamilysilvanogueira@gmail.com
